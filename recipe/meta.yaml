@@ -3,7 +3,7 @@
 
 package:
   name: r-graphql
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 14f7b9b15311e1b1f9852f888d55822eb0b43fb6756ac85d82d8023660b2319e
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
